@@ -18,36 +18,36 @@
 ### 🛠️ Tech Stack
 
 #### **Languages & Core Frameworks**
-![Java](https://shields.io)
-![Python](https://shields.io)
-![Go](https://shields.io)
-![Spring Boot](https://shields.io)
-![Spring Batch](https://shields.io)
-![Hibernate](https://shields.io)
-![JavaScript](https://shields.io)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Batch](https://img.shields.io/badge/Spring_Batch-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 #### **Streaming, Databases & Caching**
-![Apache Kafka](https://shields.io)
-![Apache Cassandra](https://shields.io)
-![MySQL](https://shields.io)
-![Redis](https://shields.io)
-![Couchbase](https://shields.io)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white)
 
 #### **Cloud, DevOps & Observability**
-![AWS](https://shields.io)
-![Kubernetes](https://shields.io)
-![Red Hat OpenShift](https://shields.io)
-![Docker](https://shields.io)
-![Jenkins](https://shields.io)
-![Elastic Stack](https://shields.io)
-![Splunk](https://shields.io)
-![Linux](https://shields.io)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Red Hat OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Elastic Stack](https://img.shields.io/badge/Elastic_Stack-005571?style=for-the-badge&logo=elasticstack&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 #### **Identity, Security & AI Dev Tools**
-![Okta](https://shields.io)
-![OAuth 2.0](https://shields.io)
-![GitHub Copilot](https://shields.io)
-![Claude](https://shields.io)
+![Okta](https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ---
 
@@ -64,17 +64,17 @@ Currently working as a **Senior Backend Engineer** on enterprise engagements (su
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://vercel.app" alt="Ramakrishna's GitHub Stats" />
-  <img height="180em" src="https://vercel.app" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rbattul1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Ramakrishna's GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rbattul1&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=rbattul1&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ---
 
 ### 📫 Connect With Me
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/ramakrishna-rk-b-81862112b/)
-[![Email](https://shields.io)](mailto:bramakrishna763@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramakrishna-rk-b-81862112b/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bramakrishna763@gmail.com)
