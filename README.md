@@ -61,15 +61,34 @@ Currently working as a **Senior Backend Engineer** on enterprise engagements (su
 
 ---
 
+### 📌 Featured Repositories
+
+<div align="center">
+  <a href="https://github.com/rbattul1/CustomerRewards">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=rbattul1&repo=CustomerRewards&theme=tokyonight&hide_border=true" alt="CustomerRewards" />
+  </a>
+  <a href="https://github.com/rbattul1/containers-from-scratch">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=rbattul1&repo=containers-from-scratch&theme=tokyonight&hide_border=true" alt="containers-from-scratch" />
+  </a>
+  <a href="https://github.com/rbattul1/solace-samples-jms">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=rbattul1&repo=solace-samples-jms&theme=tokyonight&hide_border=true" alt="solace-samples-jms" />
+  </a>
+  <a href="https://github.com/rbattul1/solace-openshift-quickstart">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=rbattul1&repo=solace-openshift-quickstart&theme=tokyonight&hide_border=true" alt="solace-openshift-quickstart" />
+  </a>
+</div>
+
+---
+
 ### 📊 GitHub Stats
 
 <div align="center">
   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=rbattul1&show_icons=true&theme=tokyonight&hide_border=true" alt="Ramakrishna's GitHub Stats" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rbattul1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rbattul1&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rbattul1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=rbattul1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
